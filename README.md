@@ -30,7 +30,6 @@ A curva Precisão × Recall é a mais informativa, porque não é inflada pela e
 | Random Forest (`class_weight='balanced'`) | _ | _ | _ | _ |
 | XGBoost (`scale_pos_weight`) | _ | _ | _ | _ |
  
-Comentário: _escreva aqui qual modelo ganhou, em qual métrica e o que isso significa._
  
 ## 4. Limiar de decisão e SHAP
  
@@ -38,7 +37,6 @@ Comentário: _escreva aqui qual modelo ganhou, em qual métrica e o que isso sig
 - **SHAP:** _quais variáveis mais pesaram (ex.: V14, V4, V12...), em que direção, e o que a explicação de uma fraude individual mostrou._ As variáveis `V1`–`V28` vêm de PCA, então indicam quais componentes pesaram, não um significado de negócio direto.
 ## 5. O que mudei em relação à Expert
  
-_Escreva com suas palavras. Sugestões de mudanças já presentes no notebook:_
  
 - Limiar escolhido por validação cruzada no treino, sem olhar o teste.
 - Pipeline com XGBoost (e não só um modelo avulso) e GridSearchCV pelo recall, registrando também precisão e F1.
