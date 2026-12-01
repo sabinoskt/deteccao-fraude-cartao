@@ -46,7 +46,7 @@ A curva Precisão × Recall é a mais informativa, porque não é inflada pela e
  
 ```
 .
-├── deteccao_fraude_cartao.ipynb   # notebook com as saídas salvas
+├── deteccao_fraude_cartao.ipynb
 ├── README.md
 ├── requirements.txt
 └── .gitignore
